@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwik Service | Vehicle servicing and inspections</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;color:#17212b;line-height:1.5}
+header,footer{background:#0b2d4d;color:#fff;padding:16px 24px}
+.hero{background:#eaf2fb;padding:48px 24px}main{max-width:960px;margin:auto;padding:0 24px 120px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{border:1px solid #d5dee8;border-radius:10px;padding:14px}
+.btn{display:inline-block;background:#b94700;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid #d5dee8;padding:6px;text-align:left}
+</style></head><body>
+<header><strong>Qwik Service</strong></header>
+<section class="hero"><h1>Car care without the wait</h1><p>Book, check or change your service visit by voice, in English or German. Use the call button at the bottom right.</p><a class="btn" href="#test">Book service</a></section>
+<main>
+<h2>Service menu</h2><div class="grid">
+<div class="card"><b>Repair and diagnostics</b><p>Diagnostic scan, dashboard lights, tune-up, A/C, exhaust.</p></div>
+<div class="card"><b>Oil change</b><p>Standard, synthetic and high-mileage.</p></div>
+<div class="card"><b>Tires</b><p>Rotation, balancing, repair, installation, alignment.</p></div>
+<div class="card"><b>Brakes</b><p>Inspection, standard and premium service.</p></div>
+<div class="card"><b>Battery and charging</b><p>Check, replacement, charging system.</p></div>
+<div class="card"><b>Maintenance basics</b><p>Filters, wipers, headlights.</p></div></div>
+<h2>How booking works</h2><ol><li>Choose a service center</li><li>Enter vehicle details</li><li>Select services</li><li>Pick date and time</li><li>Add contact info and confirm</li></ol>
+<h2>Service centers</h2><p>We serve drivers in Germany, the United States and Australia. Ask the assistant for centers near you.</p>
+<h2>Questions</h2>
+<details><summary>What time should I arrive?</summary><p>About 10 to 15 minutes early.</p></details>
+<details><summary>Are loaner vehicles available?</summary><p>It varies by location and service type.</p></details>
+<details><summary>Can I change my service center?</summary><p>Usually, before final confirmation.</p></details>
+<h2 id="test">Testing this agent?</h2>
+<p>Press the call button and allow the microphone. All three values must come from the same row. The assistant will ask for the phone number on file. Say "auf Deutsch bitte" for German:</p>
+<div class="wrap"><table><tr><th>Phone on file</th><th>Postal code</th><th>License plate</th></tr><tr><td>+49301234567</td><td>94105</td><td>BER-1024</td></tr><tr><td>+14155550102</td><td>10001</td><td>MUC-7788</td></tr><tr><td>+61412345678</td><td>60601</td><td>HAM-9001</td></tr></table></div>
+<p>To cancel in the xApp, open <a href="https://static-trial.cognigy.ai">the PIN page</a> and enter the PIN the assistant reads out.</p>
+</main>
+<footer>Qwik Service is a fictional business, built as a training demo.</footer>
+<script src="https://github.com/Cognigy/click-to-call-widget/releases/latest/download/webRTCWidget.js"></script>
+<script>
+  addEventListener("load", (event) => {
+    if (window.initWebRTCWidget) {
+      window.initWebRTCWidget("wss://endpoint-trial.cognigy.ai/e66f43e7f20a6b9b275be757e6ec662fd94e4ae45e57ac570bbbb5e95233bd67/voiceGateway");
+    }
+  });
+</script>
+</body></html>
